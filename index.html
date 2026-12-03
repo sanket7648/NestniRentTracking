@@ -42,6 +42,17 @@
       overflow-x: hidden;
     }
 
+    html[data-animation-embed='true'],
+    html[data-animation-embed='true'] body {
+      background-color: transparent !important;
+      overflow: hidden !important;
+      scrollbar-width: none;
+    }
+
+    html[data-animation-embed='true'] #deviceFrame {
+      box-shadow: none !important;
+    }
+
     h1, h2, h3, .font-display {
       font-family: 'Plus Jakarta Sans', sans-serif;
     }
@@ -513,7 +524,7 @@
           <div class="flex items-center gap-2">
             ${isOwner ? `<span class="text-[#4B666B] text-base leading-none">☰</span>` : ''}
             <div class="flex items-center gap-1.5">
-              <img src="./nestni-logo-light-theme.png" alt="" class="w-6 h-6 object-contain" />
+              <img src="/nestni-logo-light-theme.png" alt="Nestni logo" class="w-6 h-6 object-contain" />
               <span class="font-display font-extrabold text-base text-[#102A2E]">Nest<span class="text-[#0B6E5B]">ni</span></span>
             </div>
           </div>
